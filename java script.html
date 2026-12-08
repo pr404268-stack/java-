@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang ="en">
+<head>
+    <meta charset ="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Different style</title>  
+</head>
+<body>
+    <!-- q1 text color -->
+     <h3>#change text color</h3>
+    <p id="p"></p>
+    <button onclick="q1()">click</button>
+    <!-- q2 -->
+     <h3>#change background color</h3>
+     <div>
+        <h3 id="p1">priya vishwakarma</h3>
+        <button onclick="q2()">click</button>
+        <br>
+     </div>
+     <!-- q3 -->
+      <h3>#change font size</h3>
+      <p id="p2">javascript is most popular language.</p>
+      <button onclick="q3()">click</button>
+        <br>
+      <!-- q4 -->
+       <h3>#change multiple style</h3>
+       <p id="p3">priya</p>
+       <button onclick="q4()">click</button>
+       <br>
+       <!-- q5 -->
+        <h3>#hide and show</h3>
+        <p id="p4">the javaScript language is a most popular language.</p>
+        <button onclick="hide()">Hide</button>
+        <button onclick="show()">Show</button>
+        <br>
+    <script>
+        // q1 this function is change the text color
+        function q1(){
+            document.getElementById('p').innerHTML="my name is priya";
+            document.getElementById('p').style.color="blue";
+        }
+        // q2 this function is change the background color
+        function q2(){
+            document.getElementById('p1').style.backgroundColor="yellow";
+        }
+        // q3 this funtion change the font size
+        function q3(){
+            document.getElementById('p2').style.fontSize="30px";
+        }
+        // q4 this function is change the multiple style
+        function q4(){
+            document.getElementById('p3').style.padding="20px";
+            document.getElementById('p3').style.textAlign="center";
+            document.getElementById('p3').style.fontSize="35px";
+            document.getElementById('p3').style.backgroundColor="black";
+            document.getElementById('p3').style.color="white";
+        }
+        // q5 this function ids use the display method,and hide the text and show the text/elememt
+        function hide(){
+            document.getElementById('p4').style.display="none";
+        }
+        function show(){
+            document.getElementById('p4').style.display="block";
+            document.getElementById('p4').style.color="orange";
+        }
+    </script>
+</body>
+</html>
